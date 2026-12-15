@@ -34,6 +34,47 @@ button.reset{background:#2a0735;border-color:#b96acb}
 button:focus-visible{outline:3px solid #fff;outline-offset:3px}
 .note{text-align:center;color:#e8c9ee;font-size:11px;line-height:1.8;margin:16px 0 0}
 @media(max-width:620px){.page{width:min(100% - 20px,520px);padding:12px 0 26px}.hero{padding:19px 13px;border-radius:19px}.logo{font-size:36px}.hero p{font-size:11px}.areas{font-size:11px;line-height:2}form{margin-top:13px;padding:18px 13px;border-radius:19px}.section{align-items:flex-start;gap:10px;margin-bottom:17px}.num{flex-basis:36px;height:36px;font-size:17px}.section p{font-size:10px}.grid{grid-template-columns:minmax(0,1fr);gap:14px}.field.full{grid-column:auto}label{font-size:12px;margin-bottom:6px}input,select{height:49px;font-size:13px}.separator{margin:21px 0 18px}.actions{flex-direction:column;gap:10px;margin-top:21px}button{width:100%;min-height:49px;font-size:14px}}
+
+/* Readability and anti-overlap patch */
+html{font-size:16px;text-size-adjust:100%;-webkit-text-size-adjust:100%}
+body{line-height:1.65;overflow-wrap:anywhere}
+.hero,.section,.field,form,.page{min-width:0}
+.hero h1{line-height:1.75;letter-spacing:0;overflow-wrap:normal}
+.hero p,.areas{line-height:2.1}
+.section{min-width:0;align-items:flex-start}
+.section>div{min-width:0;flex:1}
+.section h2{line-height:1.9;overflow-wrap:normal}
+.section p{line-height:2.05}
+label{line-height:1.9;white-space:normal;overflow-wrap:break-word}
+input,select{line-height:1.6;line-break:auto;white-space:normal}
+input::placeholder{line-height:1.6;white-space:normal}
+.actions{align-items:stretch}
+button{line-height:1.8;white-space:normal}
+@media(max-width:620px){
+ .page{width:calc(100% - 24px);padding:14px 0 30px}
+ .hero{padding:20px 15px}
+ .hero h1{font-size:clamp(18px,5vw,23px);line-height:1.8;margin:10px 0}
+ .hero p{font-size:12px;line-height:2.1}
+ .areas{font-size:12px;line-height:2.2;padding:11px}
+ form{padding:20px 15px}
+ .section{gap:11px;margin-bottom:20px}
+ .section h2{font-size:16px;line-height:1.9}
+ .section p{font-size:11px;line-height:2}
+ .grid{gap:17px}
+ .field{width:100%}
+ label{font-size:13px;line-height:1.9;margin-bottom:8px}
+ input,select{height:54px;padding:0 14px;font-size:16px;line-height:1.5;border-radius:14px}
+ input::placeholder{font-size:14px}
+ .actions{gap:12px}
+ button{min-height:54px;padding:12px 16px;font-size:15px}
+ .note{font-size:12px;line-height:2}
+}
+@media(max-width:360px){
+ .page{width:calc(100% - 18px)}
+ .hero h1{font-size:18px}
+ .section h2{font-size:15px}
+ form{padding:17px 12px}
+}
 </style></head>
 <body><main class="page">
 <header class="hero"><div class="logo">◈ ZOZ</div><h1>استمارة التقديم لوظيفة مندوب مبيعات ميداني</h1><p>Outdoor Sales — انضم إلى فريق ZOZ وابدأ فرصتك المهنية معنا.</p><div class="areas"><b>مناطق العمل:</b> مدينة نصر · مصر الجديدة · المعادي · 6 أكتوبر · المهندسين · الجيزة · الدقي · الزمالك · وسط البلد</div></header>
